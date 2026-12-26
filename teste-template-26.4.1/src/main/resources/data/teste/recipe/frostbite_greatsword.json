@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BI","NS","BI",
+    "BI","FS","BI",
+    "BI","IC","BI"
+  ],
+  "key": {
+    "BI": "minecraft:blue_ice",
+    "IC": "teste:ice_stick",
+    "NS": "minecraft:nether_star",
+    "FS": "teste:frosted_sword"
+  },
+  "result": {
+    "id": "teste:frostbite_greatsword",
+    "count": 1
+      }
+    }
