@@ -14,17 +14,6 @@ object ModItems {
         Registries.ITEM,
         Identifier.fromNamespaceAndPath("teste", "frostbite_greatsword")
     )
-    //criar o item "frosted sword"
-    private val frosted_sword = ResourceKey.create(
-        Registries.ITEM,
-        Identifier.fromNamespaceAndPath("teste", "frosted_sword")
-    )
-    //criar o item "ice stick)
-    private val ice_stick = ResourceKey.create(
-        Registries.ITEM,
-        Identifier.fromNamespaceAndPath("teste", "ice_stick")
-    )
-
     //propriedades da espada "frostbite greatsword"
     val FROSTBITE_GREATSWORD: Item = Registry.register(
         BuiltInRegistries.ITEM, frostbite_greatsword, Item(
@@ -34,6 +23,13 @@ object ModItems {
                 .sword(ToolMaterial.DIAMOND, 14.0f, -5.0f)
         )
     )
+
+
+    //criar o item "frosted sword"
+    private val frosted_sword = ResourceKey.create(
+        Registries.ITEM,
+        Identifier.fromNamespaceAndPath("teste", "frosted_sword")
+    )
     //propriedades da espada "frosted sword"
     val FROSTED_SWORD: Item = Registry.register(
         BuiltInRegistries.ITEM, frosted_sword, Item(
@@ -42,6 +38,13 @@ object ModItems {
                 .rarity(Rarity.COMMON)
                 .sword(ToolMaterial.STONE,3.5f, 1.3f)
         )
+    )
+
+
+    //criar o item "ice stick)
+    private val ice_stick = ResourceKey.create(
+        Registries.ITEM,
+        Identifier.fromNamespaceAndPath("teste", "ice_stick")
     )
     //propriedades do "ice stick"
     val ICE_STICK: Item = Registry.register(
