@@ -28,8 +28,4 @@ eu nao sei no mine originalzao, só compacta a pasta para .jar e coloca em mods,
 ## no modrinth
 abre a sua instance (versao 26.4.1), clica na SETINHA ao lado de "+ Add content" e clica em "Upload files"
 
-copia e cola isso ou vai de pasta em pasta
-
-\teste-template-26.4.1\build\libs
-
-e escolhe o teste-1.0.0 (o teste-1.0.0-souce nao vai funcionar eu n saberia explicar o pq)
+e escolhe o teste-1.0.0.jar
